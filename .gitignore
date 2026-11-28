@@ -1,0 +1,19 @@
+node_modules/
+.next/
+out/
+build/
+public/uploads/
+coverage/
+.tsbuildinfo
+.vercel/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Logs
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*

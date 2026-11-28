@@ -1,0 +1,69 @@
+.case-studies-page-intro{padding-block:72px 16px}
+.case-studies-page-intro>.eyebrow{margin-bottom:18px}
+.case-studies-page-intro h1{max-width:850px;margin:0;font-size:clamp(42px,6vw,66px);line-height:1.08}
+.case-studies-intro{display:block;width:min(830px,100%);margin:20px 0 0;color:var(--muted);font-size:15px;line-height:1.85}
+.case-studies-section{padding-top:28px}
+.case-studies-home{padding-top:106px}
+.case-studies-home-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:32px;margin-bottom:27px}
+.case-studies-home-heading h2{margin:18px 0 0;font-size:clamp(38px,4.5vw,55px);line-height:1.1;font-weight:500}
+.case-studies-home-heading .case-studies-intro{margin-top:19px}
+.case-studies-home-heading>.text-link{flex:0 0 auto;margin-bottom:5px}
+.case-study-scroll-section{position:relative;min-width:0}
+.case-study-scroll-sticky{position:relative;width:100%}
+.case-study-scroll-meta{display:flex;width:min(1180px,100%);align-items:center;justify-content:flex-end;gap:14px;margin:0 auto 13px;color:#c4c0d9;font:10px 'DM Mono',monospace;letter-spacing:.08em;text-transform:uppercase}
+.case-study-scroll-hint-touch{display:none}
+.case-study-progress{width:92px;height:2px;overflow:hidden;background:rgba(196,192,217,.2)}
+.case-study-progress>span{display:block;width:100%;height:100%;background:var(--gold);transform:scaleX(0);transform-origin:left center}
+.case-study-scroll-viewport{width:min(1180px,100%);margin-inline:auto;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;scroll-snap-type:x mandatory;touch-action:pan-x pan-y}
+.case-study-scroll-viewport::-webkit-scrollbar{display:none}
+.case-study-scroll-track{display:flex;width:max-content;min-width:100%;height:auto;align-items:stretch;gap:24px}
+.case-study-card{display:flex;width:clamp(420px,39vw,500px);min-width:0;height:auto;flex:0 0 clamp(420px,39vw,500px);flex-direction:column;overflow:hidden;scroll-snap-align:start;border:1px solid rgba(184,157,255,.18);border-radius:10px;background:linear-gradient(145deg,#111428,#0b0d1d);transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease}
+.case-study-card:hover,.case-study-card:focus-visible{transform:translateY(-5px);border-color:#a855f799;box-shadow:0 16px 38px #8b35ff1b;outline:none}
+.case-study-image{position:relative;width:100%;height:auto;aspect-ratio:16/9;overflow:hidden;background:#111326}
+.case-study-image::after{position:absolute;inset:35% 0 0;background:linear-gradient(0deg,#07091dcc,transparent);content:"";pointer-events:none}
+.case-study-image img,.case-study-hero-image img{object-fit:cover;transition:transform .42s ease,filter .42s ease}
+.case-study-card:hover .case-study-image img,.case-study-card:focus-visible .case-study-image img{transform:scale(1.035);filter:brightness(1.07)}
+.case-study-image-label{position:absolute;z-index:1;right:14px;bottom:13px;left:16px;color:#f5f3ff;font:9px 'DM Mono',monospace;letter-spacing:.13em}
+.case-study-copy{display:flex;min-width:0;flex:1;flex-direction:column;align-items:flex-start;padding:19px 21px 20px}
+.case-study-category{color:var(--gold);font:9px 'DM Mono',monospace;letter-spacing:.13em}
+.case-study-copy h2,.case-study-copy h3{max-width:480px;margin:11px 0 8px;color:var(--white);font:600 clamp(20px,2.2vw,24px)/1.25 Manrope,sans-serif;letter-spacing:-.035em}
+.case-study-copy>p{max-width:460px;margin:0;color:var(--muted);font-size:13px;line-height:1.7}
+.case-study-link{display:flex;align-items:center;gap:9px;margin-top:auto;padding-top:18px;color:var(--gold);font-size:12px;font-weight:600}
+.case-study-link span{transition:transform .32s ease}
+.case-study-card:hover .case-study-link span,.case-study-card:focus-visible .case-study-link span{transform:translateX(4px)}
+.case-study-scroll-section.is-scroll-driven .case-study-scroll-sticky{position:sticky;top:92px;display:flex;height:clamp(460px,calc(100vh - 140px),620px);flex-direction:column;overflow:hidden}
+.case-study-scroll-section.is-scroll-driven .case-study-scroll-viewport{width:min(1180px,100%);height:0;flex:1 1 auto;overflow:hidden;scroll-snap-type:none}
+.case-study-scroll-section.is-scroll-driven .case-study-scroll-track{height:100%;will-change:transform}
+.case-study-scroll-section.is-scroll-driven .case-study-card{height:100%;flex-basis:clamp(420px,39vw,500px)}
+.case-study-detail{padding-bottom:105px}
+.case-study-hero-image{position:relative;height:clamp(270px,48vw,580px);margin:0;overflow:hidden;border:1px solid var(--line);background:#101326}
+.case-study-hero-image::after{position:absolute;inset:50% 0 0;background:linear-gradient(0deg,#07091dcc,transparent);content:""}
+.case-study-hero-image figcaption{position:absolute;z-index:1;right:22px;bottom:20px;left:22px;display:flex;justify-content:space-between;color:#f5f3ff;font:9px 'DM Mono',monospace;letter-spacing:.14em}
+.case-study-hero-image figcaption span{color:var(--gold)}
+.case-study-challenge{max-width:760px;padding:85px 0 76px}
+.case-study-challenge h2,.case-study-detail-grid h2{margin:15px 0;font:500 clamp(30px,4vw,44px)/1.15 Manrope,sans-serif;letter-spacing:-.045em}
+.case-study-challenge>p:last-child{max-width:680px;color:var(--muted);font-size:15px;line-height:1.9}
+.case-study-section-heading{margin-bottom:28px}
+.case-study-section-heading h2{margin:12px 0 0;font:500 clamp(32px,4vw,48px)/1.1 Manrope,sans-serif;letter-spacing:-.05em}
+.case-study-section-heading h2 span{color:var(--gold);font-size:.65em}
+.case-study-comparison-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.case-study-way{position:relative;min-width:0;padding:31px;border:1px solid var(--line);background:#0e1021}
+.case-study-old{border-top:2px solid #76788b}
+.case-study-new{border-top:2px solid var(--purple);background:radial-gradient(ellipse at 100% 0,#51248326,transparent 55%),#0e1021}
+.case-study-way-icon{display:grid;width:34px;height:34px;place-items:center;margin-bottom:22px;border:1px solid var(--line);border-radius:50%;color:#aeb0c0;font-size:18px}
+.case-study-new .case-study-way-icon{border-color:#8b35ff55;color:var(--gold);box-shadow:0 0 22px #8b35ff24}
+.case-study-way h3{margin:9px 0 20px;font:500 21px Manrope,sans-serif}
+.case-study-way ul,.case-study-feature-list{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.case-study-way li{position:relative;padding-left:19px;color:var(--muted);font-size:13px;line-height:1.75}
+.case-study-way li::before{position:absolute;left:0;color:#9698aa;content:"•"}
+.case-study-new li::before{color:var(--gold)}
+.case-study-detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:50px;padding:82px 0 66px}
+.case-study-detail-grid h2{font-size:31px}
+.case-study-feature-list{gap:12px}
+.case-study-feature-list li{display:flex;gap:12px;align-items:flex-start;color:var(--muted);font-size:13px;line-height:1.65}
+.case-study-feature-list li span{flex:0 0 18px;color:var(--gold)}
+.case-study-back{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:25px;border-top:1px solid var(--line)}
+@media(max-width:900px){.case-study-scroll-hint-desktop{display:none}.case-study-scroll-hint-touch{display:inline}.case-study-scroll-viewport{width:100%;overflow-x:auto}.case-study-scroll-track{height:auto;gap:20px}.case-study-card{width:clamp(360px,58vw,460px);flex-basis:clamp(360px,58vw,460px)}.case-study-scroll-section.is-scroll-driven{height:auto!important}.case-study-scroll-section.is-scroll-driven .case-study-scroll-sticky{position:relative;top:auto;height:auto;overflow:visible}.case-study-scroll-section.is-scroll-driven .case-study-scroll-viewport{height:auto;flex:none;overflow-x:auto}.case-study-scroll-section.is-scroll-driven .case-study-scroll-track{height:auto;transform:none!important}.case-study-scroll-section.is-scroll-driven .case-study-card{height:auto;flex-basis:clamp(360px,58vw,460px)}.case-study-comparison-grid{gap:14px}.case-study-way{padding:24px}.case-study-detail-grid{gap:28px;padding-top:65px}}
+@media(max-width:640px){.case-studies-page-intro{padding-block:60px 10px}.case-studies-page-intro>.eyebrow{margin-bottom:15px}.case-studies-page-intro h1{font-size:clamp(40px,11vw,54px)}.case-studies-intro{font-size:14px;line-height:1.8;margin-top:16px}.case-studies-section{padding-top:20px}.case-studies-home{padding-top:68px}.case-studies-home-heading{display:block;margin-bottom:21px}.case-studies-home-heading h2{font-size:42px}.case-studies-home-heading .text-link{margin-top:15px}.case-study-scroll-meta{margin-bottom:10px}.case-study-scroll-viewport{width:calc(100vw - 38px);margin-left:calc(50% - 50vw + 19px)}.case-study-scroll-track{gap:14px}.case-study-card{width:min(86vw,420px);flex-basis:min(86vw,420px)}.case-study-copy{padding:17px 18px 18px}.case-study-copy h2,.case-study-copy h3{font-size:21px}.case-study-hero-image{height:270px}.case-study-challenge{padding:60px 0 55px}.case-study-detail-grid{grid-template-columns:1fr;gap:38px;padding:58px 0 48px}.case-study-way{padding:23px}.case-study-back{align-items:flex-start;flex-direction:column}.case-study-back .button{width:100%}}
+@media(prefers-reduced-motion:reduce){.case-study-scroll-section,.case-study-scroll-sticky,.case-study-scroll-viewport,.case-study-scroll-track{height:auto!important;position:relative!important;top:auto!important;overflow:visible!important}.case-study-scroll-viewport{width:100%!important;flex:none!important}.case-study-scroll-track{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));width:100%!important;gap:20px!important;transform:none!important;will-change:auto!important}.case-study-card{width:100%;height:auto;max-width:520px;flex-basis:auto;scroll-snap-align:none}.case-study-card,.case-study-image img,.case-study-link span{transition:none!important}.case-study-scroll-meta{display:none}.case-study-card:hover,.case-study-card:focus-visible{transform:none}.case-study-card:hover .case-study-image img,.case-study-card:focus-visible .case-study-image img{transform:none}}
+@media(max-width:640px) and (prefers-reduced-motion:reduce){.case-study-scroll-track{grid-template-columns:1fr!important}.case-study-card{justify-self:stretch;max-width:none}}

@@ -1,0 +1,182 @@
+/* Focused styling for the existing CSS-built hero illustration. */
+.hero-art {
+  isolation: isolate;
+  overflow: visible;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.hero-art::before {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  background: radial-gradient(ellipse 46% 45% at 56% 52%, #39215866 0%, #8b35ff1c 52%, transparent 100%);
+  content: "";
+  pointer-events: none;
+}
+
+.art-orbit {
+  z-index: 2;
+  contain: paint;
+  border-color: #b17cff36;
+  transform-origin: center;
+  animation: orbit-purple 54s linear infinite;
+}
+
+.art-orbit::after {
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg 265deg,
+    #b17cff12 278deg,
+    #b17cff68 287deg,
+    #d8b8ffb0 292deg,
+    #b17cff30 299deg,
+    transparent 310deg 360deg
+  );
+  content: "";
+  z-index: 0;
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  animation: orbit-trace 19s linear infinite;
+  pointer-events: none;
+}
+
+.orbit-particle {
+  position: absolute;
+  z-index: 1;
+  inset: -0.5px;
+  border: 0;
+  offset-path: ellipse(50% 50% at 50% 50%);
+  offset-anchor: center;
+  pointer-events: none;
+}
+
+.orbit-particle::before,
+.orbit-particle::after {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border-radius: 50%;
+  content: "";
+  transform: translate(-50%, -50%);
+}
+
+.orbit-particle::before {
+  width: 7px;
+  height: 7px;
+  opacity: 0.72;
+}
+
+.orbit-particle::after {
+  width: 2px;
+  height: 2px;
+  background: #fff;
+}
+
+.orbit-particle-purple::before {
+  background: #9f62ff;
+  box-shadow: 0 0 7px 2px #9f62ff88;
+}
+
+.orbit-particle-purple::after {
+  box-shadow: 0 0 5px 2px #d9c1ff;
+}
+
+.orbit-particle-gold::before {
+  background: #ffc400;
+  box-shadow: 0 0 7px 2px #ffc40088;
+}
+
+.orbit-particle-gold::after {
+  box-shadow: 0 0 5px 2px #ffe27a;
+}
+
+.orbit-particle-purple-a {
+  offset-distance: 9%;
+  animation: particle-orbit 23s linear infinite -3s;
+}
+
+.orbit-particle-purple-b {
+  offset-distance: 64%;
+  animation: particle-orbit 31s linear infinite -17s reverse;
+}
+
+.orbit-particle-gold-a {
+  offset-distance: 28%;
+  animation: particle-orbit 27s linear infinite -8s reverse;
+}
+
+.orbit-particle-gold-b {
+  offset-distance: 78%;
+  animation: particle-orbit 36s linear infinite -21s;
+}
+
+.orbit-two {
+  width: min(500px, 100%);
+  border-color: #ffc62924;
+  animation: orbit-gold 68s linear infinite;
+}
+
+.orbit-two::after {
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg 268deg,
+    #ffc62908 278deg,
+    #ffc62954 287deg,
+    #ffe27a88 292deg,
+    #ffc62920 299deg,
+    transparent 310deg 360deg
+  );
+  animation-direction: reverse;
+  animation-duration: 27s;
+}
+
+.orbit-one {
+  width: min(470px, 100%);
+}
+
+.house {
+  z-index: 3;
+}
+
+.art-tag,
+.art-cross {
+  z-index: 4;
+}
+
+@keyframes orbit-trace {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+@keyframes orbit-purple {
+  from { transform: rotate(-25deg); }
+  to { transform: rotate(335deg); }
+}
+
+@keyframes orbit-gold {
+  from { transform: rotate(28deg); }
+  to { transform: rotate(-332deg); }
+}
+
+@keyframes particle-orbit {
+  from { offset-distance: 0%; }
+  to { offset-distance: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .art-orbit,
+  .art-orbit::after,
+  .orbit-particle {
+    animation: none;
+  }
+}
