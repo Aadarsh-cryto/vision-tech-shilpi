@@ -91,9 +91,9 @@ export default async function Home() {
       <section className="service-strip" aria-label="Our services"><div className="service-track">{services.map(([n, title, desc]) => <div className="service-item" key={n}><span className="service-no">{n}</span><div><b>{title}</b><small>{desc}</small></div><span className="service-arrow">↗</span></div>)}</div></section>
 
       <section className="section wrap" id="products">
-        <div className="section-head"><div><p className="eyebrow">PRODUCTS</p><h2>Our Products</h2></div><p className="section-intro">Technology solutions that help real estate businesses present properties, connect with customers, and simplify everyday operations.</p></div>
+        <div className="section-head products-header"><div><p className="eyebrow">PRODUCTS</p><h2>Our Products</h2></div><p className="section-intro">Technology solutions that help real estate businesses present properties, connect with customers, and simplify everyday operations.</p></div>
         <div id="solutions"><div className="section-head"><div><p className="eyebrow">BUILT FOR PROPERTY JOURNEYS</p><h2>Our Solutions</h2></div></div><SolutionsShowcase solutions={solutionCards} /></div>
-        <div className="products-preview-cta"><Link className="button" href="/products#solutions">Explore All Products <span aria-hidden="true">↗</span></Link></div>
+        <div className="products-footer-buttons"><Link className="button" href="/products#solutions">Explore All Products <span aria-hidden="true">↗</span></Link><Link className="button" href="/contact">Custom Product <span aria-hidden="true">↗</span></Link></div>
       </section>
 
       <section className="statement"><div className="wrap statement-inner"><p className="eyebrow">VISION TECH SHILPI</p><p className="statement-line">{home.statementTitle} <em>{home.statementAccent}</em></p><Link className="text-link" href="/about">Get to know us <span>→</span></Link></div></section>

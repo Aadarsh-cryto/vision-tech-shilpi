@@ -5,6 +5,10 @@ import immersive3dImage from "@/public/solimage/3dmodel.png";
 import realEstateWebsiteImage from "@/public/solimage/realestatewebsite.png";
 import crmDashboardImage from "@/public/solimage/crm.jpg";
 import whatsappBotImage from "@/public/solimage/wpbot.png";
+import attendanceSystemImage from "@/public/solimage/attdance system.png";
+import geoTagFieldImage from "@/public/solimage/GeoTag Field Force Dashboard.png";
+import notificationImage from "@/public/solimage/notification.png";
+import visitVerificationImage from "@/public/solimage/visit verification.png";
 
 export type SolutionCard = {
   slug: string;
@@ -98,6 +102,86 @@ const solutionCatalog: SolutionCard[] = [
     ],
     benefit: "Customers can ask questions through a familiar messaging channel, with capabilities depending on the connected setup.",
     ctaLabel: "Discuss WhatsApp Automation",
+  },
+  {
+    slug: "attendance-system",
+    title: "Attendance System",
+    summary: "Smart attendance tracking for property teams and site staff.",
+    description: "Digital attendance management helps property teams track site staff visits, work hours, and field team presence with accurate records and real-time visibility.",
+    image: attendanceSystemImage,
+    imageAlt: "Attendance tracking interface showing staff check-ins and work hour logs",
+    features: [
+      "Digital check-in and check-out.",
+      "Site-wise attendance tracking.",
+      "Work hour logs and reports.",
+      "Real-time team presence visibility.",
+    ],
+    benefit: "Property managers can monitor field team attendance and site visits from a single dashboard.",
+    ctaLabel: "Explore Attendance System",
+  },
+  {
+    slug: "geotag-field-force",
+    title: "GeoTag Field Force Dashboard",
+    summary: "Track field teams and geo-tagged property visits on one dashboard.",
+    description: "A location-aware dashboard helps teams manage field staff, verify site visits through geo-tagging, and coordinate property inspections across multiple locations.",
+    image: geoTagFieldImage,
+    imageAlt: "Field force dashboard with geo-tagged property visit locations on a map",
+    features: [
+      "Geo-tagged visit verification.",
+      "Field team location tracking.",
+      "Site inspection management.",
+      "Multi-location coordination.",
+    ],
+    benefit: "Teams can verify property visits and manage field operations with location-based accountability.",
+    ctaLabel: "Explore Field Force Tools",
+  },
+  {
+    slug: "neon-plot-layouts",
+    title: "Neon Plot Layouts",
+    summary: "Vibrant, neon-styled plot visualization for modern property presentations.",
+    description: "Neon-styled interactive plot layouts bring property boundaries and dimensions to life with striking visual design, perfect for modern real estate presentations.",
+    image: plotLayoutImage,
+    imageAlt: "Neon-styled interactive plot layout with glowing boundaries and plot markers",
+    features: [
+      "Neon-styled plot visualization.",
+      "Interactive boundary markers.",
+      "Plot dimension overlays.",
+      "Modern visual presentation.",
+    ],
+    benefit: "Eye-catching plot layouts that stand out in property presentations and marketing materials.",
+    ctaLabel: "View Neon Layouts",
+  },
+  {
+    slug: "notification-system",
+    title: "Notification System",
+    summary: "Real-time alerts and notifications for property stakeholders.",
+    description: "A notification system keeps buyers, sellers, and agents informed with real-time alerts about property updates, viewing schedules, and important announcements.",
+    image: notificationImage,
+    imageAlt: "Notification interface showing property alerts and update messages",
+    features: [
+      "Real-time push notifications.",
+      "Property update alerts.",
+      "Viewing schedule reminders.",
+      "Multi-channel notification delivery.",
+    ],
+    benefit: "Stakeholders stay informed about property developments and scheduled activities without delay.",
+    ctaLabel: "Set Up Notifications",
+  },
+  {
+    slug: "visit-verification",
+    title: "Visit Verification",
+    summary: "Verify and manage property site visits with confidence.",
+    description: "A visit verification system helps validate property site visits, record visitor details, and maintain secure access logs for real estate teams.",
+    image: visitVerificationImage,
+    imageAlt: "Visit verification interface showing verified site visits and visitor records",
+    features: [
+      "Visit check-in verification.",
+      "Visitor identity validation.",
+      "Site access logs.",
+      "Visit history and reports.",
+    ],
+    benefit: "Secure and verified property visits with complete records for every site interaction.",
+    ctaLabel: "Verify Site Visits",
   },
 ];
 
