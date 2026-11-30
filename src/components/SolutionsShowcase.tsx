@@ -82,13 +82,11 @@ export function SolutionsShowcase({ solutions, compact = false }: { solutions: S
             </div>
             <div className="card-copy">
               <h3>{solution.title}</h3>
+              <p>{solution.summary}</p>
               {!compact && (
-                <>
-                  <p>{solution.summary}</p>
-                  <span className="solution-card-action">
-                    Explore solution <span aria-hidden="true">↗</span>
-                  </span>
-                </>
+                <span className="solution-card-action">
+                  Explore solution <span aria-hidden="true">↗</span>
+                </span>
               )}
             </div>
           </article>
