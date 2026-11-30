@@ -92,7 +92,7 @@ export default async function Home() {
 
       <section className="section wrap" id="products">
         <div className="section-head products-header"><div><p className="eyebrow">PRODUCTS</p><h2>Our Products</h2></div><p className="section-intro">Technology solutions that help real estate businesses present properties, connect with customers, and simplify everyday operations.</p></div>
-        <div id="solutions"><div className="section-head"><div><p className="eyebrow">BUILT FOR PROPERTY JOURNEYS</p><h2>Our Solutions</h2></div></div><SolutionsShowcase solutions={solutionCards} /></div>
+        <div id="solutions"><div className="section-head"><div><p className="eyebrow">BUILT FOR PROPERTY JOURNEYS</p><h2>Our Solutions</h2></div></div><SolutionsShowcase solutions={solutionCards} compact={true} /></div>
         <div className="products-footer-buttons"><Link className="button" href="/products#solutions">Explore All Products <span aria-hidden="true">↗</span></Link><Link className="button" href="/contact">Custom Product <span aria-hidden="true">↗</span></Link></div>
       </section>
 

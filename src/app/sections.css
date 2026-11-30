@@ -61,16 +61,18 @@
 #solutions .solution-card:nth-child(9) { --card-reveal-delay: 1120ms; }
 #solutions .solution-card:nth-child(10) { --card-reveal-delay: 1260ms; }
 
-#solutions .solution-card:nth-child(1) { grid-column: 1 / span 2; }
-#solutions .solution-card:nth-child(2) { grid-column: 3 / span 2; }
-#solutions .solution-card:nth-child(3) { grid-column: 5 / span 2; }
-#solutions .solution-card:nth-child(4) { grid-column: 7 / span 2; }
-#solutions .solution-card:nth-child(5) { grid-column: 1 / span 2; }
-#solutions .solution-card:nth-child(6) { grid-column: 3 / span 2; }
-#solutions .solution-card:nth-child(7) { grid-column: 5 / span 2; }
-#solutions .solution-card:nth-child(8) { grid-column: 7 / span 2; }
-#solutions .solution-card:nth-child(9) { grid-column: 1 / span 2; }
-#solutions .solution-card:nth-child(10) { grid-column: 3 / span 2; }
+@media (min-width: 901px) {
+  #solutions .solution-card:nth-child(1) { grid-column: 1 / span 2; }
+  #solutions .solution-card:nth-child(2) { grid-column: 3 / span 2; }
+  #solutions .solution-card:nth-child(3) { grid-column: 5 / span 2; }
+  #solutions .solution-card:nth-child(4) { grid-column: 7 / span 2; }
+  #solutions .solution-card:nth-child(5) { grid-column: 1 / span 2; }
+  #solutions .solution-card:nth-child(6) { grid-column: 3 / span 2; }
+  #solutions .solution-card:nth-child(7) { grid-column: 5 / span 2; }
+  #solutions .solution-card:nth-child(8) { grid-column: 7 / span 2; }
+  #solutions .solution-card:nth-child(9) { grid-column: 1 / span 2; }
+  #solutions .solution-card:nth-child(10) { grid-column: 3 / span 2; }
+}
 
 #solutions .solution-card:hover,
 #solutions .solution-card:focus-within {
@@ -189,6 +191,18 @@
   display: inline-block;
   font-size: 15px;
   transition: transform 380ms ease;
+}
+
+#solutions .solution-card.compact .card-copy {
+  padding: 20px 21px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+#solutions .solution-card.compact .card-copy h3 {
+  margin-bottom: 0;
+  min-height: auto;
 }
 
 #solutions .card-copy a:hover span,

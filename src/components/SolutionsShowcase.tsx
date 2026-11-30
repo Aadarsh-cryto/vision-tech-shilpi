@@ -7,7 +7,7 @@ import type { KeyboardEvent, MouseEvent } from "react";
 import type { SolutionCard } from "@/lib/solutions";
 import { RevealOnView } from "@/components/RevealOnView";
 
-export function SolutionsShowcase({ solutions }: { solutions: SolutionCard[] }) {
+export function SolutionsShowcase({ solutions, compact = false }: { solutions: SolutionCard[]; compact?: boolean }) {
   const [selectedSolution, setSelectedSolution] = useState<SolutionCard | null>(null);
   const dialogRef = useRef<HTMLDialogElement>(null);
   const closeButtonRef = useRef<HTMLButtonElement>(null);
@@ -63,7 +63,7 @@ export function SolutionsShowcase({ solutions }: { solutions: SolutionCard[] }) 
             aria-haspopup="dialog"
             aria-label={`View details for ${solution.title}`}
             aria-roledescription="solution card"
-            className={`solution-card card-${index + 1}`}
+            className={`solution-card card-${index + 1}${compact ? " compact" : ""}`}
             key={solution.slug}
             onClick={(event) => openSolution(solution, event.currentTarget)}
             onKeyDown={(event) => handleCardKeyDown(event, solution)}
@@ -82,10 +82,14 @@ export function SolutionsShowcase({ solutions }: { solutions: SolutionCard[] }) 
             </div>
             <div className="card-copy">
               <h3>{solution.title}</h3>
-              <p>{solution.summary}</p>
-              <span className="solution-card-action">
-                Explore solution <span aria-hidden="true">↗</span>
-              </span>
+              {!compact && (
+                <>
+                  <p>{solution.summary}</p>
+                  <span className="solution-card-action">
+                    Explore solution <span aria-hidden="true">↗</span>
+                  </span>
+                </>
+              )}
             </div>
           </article>
         ))}
